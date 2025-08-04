@@ -1,0 +1,6 @@
+Idusuario|Nombre|ApellidoPaterno|ApellidoMaterno|Email|UserName|Password|Sexo|Telefono|Celular|FechaNacimiento|CURP|ROL
+11|Fernando|Castro|Mendoza|fernando.cm@gmail.com|FernandoCM|Fer@2025Cm|H|5556789012|5556789012|12/05/2020|CAMF941205HDFRNDZ4|2
+12|Lucia|Navarro|Ortiz|lucia.no@gmail.com|LuciaNO|Lucia#2025No|M|5557890123|5557890123|09-27-1997|NAOL970411MDFRRTC1|3
+13|Daniel|Vargas|Ramirez|daniel.vr@gmail.com|DanielVR|Dan!2025Vr|H|5558901234|5558901234|09-27-1997|VARD960927HDFRZNL6|1
+14|Valeria|Torres|Martinez|valeria.tm@gmail.com|ValeriaTM|Val@2025Tm|M|5559012345|5559012345|09-27-1997|TOMV020214MDFRNRA2|3
+15|Javier|Lopez|Sanchez|javier.ls@gmail.com|JavierLS|Jav#2025Ls|H|5550123456|5550123456|09-27-1997|LOSJ930819HDFRZCV9|2

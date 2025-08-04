@@ -1,0 +1,6 @@
+Idusuario|Nombre|ApellidoPaterno|ApellidoMaterno|Email|UserName|Password|Sexo|Telefono|Celular|FechaNacimiento|CURP|ROL
+1|Diego|Prado|Camarillo|Diego123456@gmail.com|DiegoPradoCam|123456@Hh|H|5555555555|5555555555|12/05/2020|PACD020301HMCRMGA9|1
+2|Jose|Sanchez|Cerda|Jose56@gmail.com|JoseSanJo|12345678@Hh|H|5555555555|5555555555|12/05/2020|PACD020301HMCRMGA9|2
+3|Jennifer|Lopez|Porra|Jennifer66@gmail.com|JenniferLoLo|123456@Hh|M|5555555555|5555555555|12/05/2020|PACD020301HMCRMGA9|2
+4|Lupita|Rodriguez|Ortega|Lupita77@gmail.com|LupitaRoRo|123456@Hh|M|5555555555|5555555555|12/05/2020|PACD020301HMCRMGA9|3
+5|Pedro|Doriga|Perez|Pedro88@gmail.com|PedroDoriri|123456@Hh|H|5555555555|5555555555|12/05/2020|PACD020301HMCRMGA9|3

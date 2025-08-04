@@ -1,0 +1,6 @@
+Idusuario|Nombre|ApellidoPaterno|ApellidoMaterno|Email|UserName|Password|Sexo|Telefono|Celular|FechaNacimiento|CURP|ROL
+6|Andrea|Martinez|Gomez|andrea.mg@gmail.com|AndreaMG|Pass123@Mg|M|5551234567|5551234567|1998-03-15|MAGM980315MDFRZNA4|1
+7|Carlos|Hernandez|Lopez|carlos.hl@gmail.com|CarlosHL|Carlos@123|H|5552345678|5552345678|1995-07-22|HELC950722HDFRNZB6|2
+8|Sofia|Gutierrez|Vega|sofia.gv@gmail.com|SofiaGV|Sofia@456|M|5553456789|5553456789|2000-11-09|GUVS001109MDFRZLA2|3
+9|Luis|Ramirez|Diaz|luis.rd@gmail.com|LuisRD|Luis@789|H|5554567890|5554567890|1999-01-30|RADL990130HDFRMLB3|2
+10|Monica|Salinas|Rios|monica.sr@gmail.com|MonicaSR|Monica@321|M|5555678901|5555678901|2001-06-18|SIRM010618MDFRLNA8|1

@@ -1,0 +1,87 @@
+﻿@model ML.Usuario
+@{
+    ViewBag.Title = "UsuariViewGetAll";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>UsuariViewGetAll</h2>
+
+<container>
+    <div class="row">
+        <div class="col-12">
+            <div class="row">
+                <div class="col table-responsive" >
+
+                    <table class="table table-sm">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Status</th>
+                                <th>Id</th>
+                                <th>Foto</th>
+                                <th>Nombre</th>
+                                <th>A.Paterno</th>
+                                <th>A.Materno</th>
+                                <th>Email</th>
+                                <th>UserName</th>
+                                <th>Telefono</th>
+                                <th>Curp</th>
+                                <th>Rol</th>
+                                <th>Calle</th>
+                                <th>#Interior</th>
+                                <th>#Exterior</th>
+                                <th>Delete</th>
+                                <th>Edit</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (ML.Usuario usuario in Model.Usuarios)
+                            {
+
+                                <tr>
+                                    <td>
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="StatusUser" onchange="UserStatus( this, @usuario.IdUsuario)">
+                                        </div>
+                                    </td>
+                                    <td>@usuario.IdUsuario</td>
+                                    @if (usuario.Imagen != null)
+                                    {
+                                        <td>
+                                            <img style="width:45px" src="data:image/*;base64,@Convert.ToBase64String(usuario.Imagen) " />
+
+                                        </td>
+                                    }
+                                    else
+                                    {
+                                        <td>
+                                            <img alt="" src="~/Content/Imagenes/defaultUser.jpeg" id="imgInput" style="width:45px" />
+                                        </td>
+                                    }
+                                    <td>@usuario.Nombre</td>
+                                    <td>@usuario.ApellidoPaterno</td>
+                                    <td>@usuario.ApellidoMaterno</td>
+                                    <td>@usuario.Email</td>
+                                    <td>@usuario.UserName</td>
+                                    <td>@usuario.Telefono</td>
+                                    <td>@usuario.Curp</td>
+                                    <td>@usuario.Rol.Nombre</td>
+                                    <td>@usuario.Direccion.Calle</td>
+                                    <td>@usuario.Direccion.NumeroInterior</td>
+                                    <td>@usuario.Direccion.NumeroExterior</td>
+
+                                    <td>
+                                        <a class="btn btn-danger" href="@Url.Action("Delete", "Usuario", new { IdUsuario = usuario.IdUsuario })" onclick="return confirm('Deseas eliminar usuario?') "><i class="bi bi-trash"></i></a>
+                                    </td>
+                                    <td>
+                                        <a class="btn btn-info" href="@Url.Action("Formulario", "Usuario", new { IdUsuario = usuario.IdUsuario })"><i class="bi bi-pencil-square"></i></a>
+                                    </td>
+                                </tr>
+
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</container>

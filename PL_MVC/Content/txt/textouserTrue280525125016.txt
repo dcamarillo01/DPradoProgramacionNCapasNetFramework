@@ -1,0 +1,6 @@
+Idusuario|Nombre|ApellidoPaterno|ApellidoMaterno|Email|UserName|Password|Sexo|Telefono|Celular|CURP|ROL|Calle|NumeroInterior|NumeroExterior
+1|Diego|Prado|Camarillo|Diego@gmail.com|DiegoPrado|123456@Hh|H|5555555555|5555555555|PACD020301HMCRMGA9|1|BenitoJuarez|8|12
+2|Jose|Sanchez|Cerda|Jose@gmail.com|JoseSan|12345678@Hh|H|5555555555|5555555555|PACD020301HMCRMGA9|2|BenitoJuarez|8|12
+3|Jennifer|Lopez|Porra|Jennifer@gmail.com|JenniferLo|123456@Hh|M|5555555555|5555555555|PACD020301HMCRMGA9|2|BenitoJuarez|8|12
+4|Lupita|Rodriguez|Ortega|Lupita@gmail.com|LupitaRo|123456@Hh|M|5555555555|5555555555|PACD020301HMCRMGA9|3|BenitoJuarez|8|12
+5|Pedro|Doriga|Perez|Pedro@gmail.com|PedroDori|123456@Hh|H|5555555555|5555555555|PACD020301HMCRMGA9|5|BenitoJuarez|8|11

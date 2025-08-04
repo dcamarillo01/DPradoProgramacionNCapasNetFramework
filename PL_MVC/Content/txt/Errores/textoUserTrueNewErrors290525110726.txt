@@ -1,0 +1,5 @@
+Email: andrea.mg@gmail.com es invalido |UserName: AndreaMG es invalido |Fecha: 1998-03-15 es formato incorrecto o invalido |
+Email: carlos.hl@gmail.com es invalido |UserName: CarlosHL es invalido |Fecha: 1995-07-22 es formato incorrecto o invalido |
+Email: sofia.gv@gmail.com es invalido |UserName: SofiaGV es invalido |Fecha: 2000-11-09 es formato incorrecto o invalido |
+Email: luis.rd@gmail.com es invalido |UserName: LuisRD es invalido |Fecha: 1999-01-30 es formato incorrecto o invalido |
+Email: monica.sr@gmail.com es invalido |UserName: MonicaSR es invalido |Fecha: 2001-06-18 es formato incorrecto o invalido |
